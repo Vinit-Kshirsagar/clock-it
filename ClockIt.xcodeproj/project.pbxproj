@@ -1,0 +1,507 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000101 /* ClockItApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000201 /* ClockItApp.swift */; };
+		A10000000000000000000102 /* StudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000202 /* StudioView.swift */; };
+		A10000000000000000000103 /* StudioModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000203 /* StudioModel.swift */; };
+		A10000000000000000000104 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000204 /* SettingsView.swift */; };
+		A10000000000000000000105 /* WallpaperCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000205 /* WallpaperCapture.swift */; };
+		A10000000000000000000106 /* GrokClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000206 /* GrokClient.swift */; };
+		A10000000000000000000107 /* StyleDirector.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000207 /* StyleDirector.swift */; };
+		A10000000000000000000108 /* APIKeyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000208 /* APIKeyStore.swift */; };
+		A10000000000000000000109 /* ColorHex.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000209 /* ColorHex.swift */; };
+		A1000000000000000000010A /* ClockStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000020A /* ClockStyle.swift */; };
+		A1000000000000000000010B /* ClockStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000020B /* ClockStore.swift */; };
+		A1000000000000000000010C /* FallbackStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000020C /* FallbackStyles.swift */; };
+		A1000000000000000000010D /* ClockFaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000020D /* ClockFaceView.swift */; };
+		A1000000000000000000010E /* AnalogClockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000020E /* AnalogClockView.swift */; };
+		A1000000000000000000010F /* DigitalClockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000020F /* DigitalClockView.swift */; };
+		A10000000000000000000110 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000210 /* Assets.xcassets */; };
+		A10000000000000000000111 /* ClockItWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000211 /* ClockItWidget.swift */; };
+		A10000000000000000000112 /* ColorHex.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000209 /* ColorHex.swift */; };
+		A10000000000000000000113 /* ClockStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000020A /* ClockStyle.swift */; };
+		A10000000000000000000114 /* ClockStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000020B /* ClockStore.swift */; };
+		A10000000000000000000115 /* FallbackStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000020C /* FallbackStyles.swift */; };
+		A10000000000000000000116 /* ClockFaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000020D /* ClockFaceView.swift */; };
+		A10000000000000000000117 /* AnalogClockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000020E /* AnalogClockView.swift */; };
+		A10000000000000000000118 /* DigitalClockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000020F /* DigitalClockView.swift */; };
+		A10000000000000000000119 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000212 /* Assets.xcassets */; };
+		A1000000000000000000011A /* ClockItWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A10000000000000000000213 /* ClockItWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A10000000000000000000301 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A10000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A10000000000000000000003;
+			remoteInfo = ClockItWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A10000000000000000000401 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A1000000000000000000011A /* ClockItWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000201 /* ClockItApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockItApp.swift; sourceTree = "<group>"; };
+		A10000000000000000000202 /* StudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioView.swift; sourceTree = "<group>"; };
+		A10000000000000000000203 /* StudioModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioModel.swift; sourceTree = "<group>"; };
+		A10000000000000000000204 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A10000000000000000000205 /* WallpaperCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperCapture.swift; sourceTree = "<group>"; };
+		A10000000000000000000206 /* GrokClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokClient.swift; sourceTree = "<group>"; };
+		A10000000000000000000207 /* StyleDirector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StyleDirector.swift; sourceTree = "<group>"; };
+		A10000000000000000000208 /* APIKeyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIKeyStore.swift; sourceTree = "<group>"; };
+		A10000000000000000000209 /* ColorHex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorHex.swift; sourceTree = "<group>"; };
+		A1000000000000000000020A /* ClockStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockStyle.swift; sourceTree = "<group>"; };
+		A1000000000000000000020B /* ClockStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockStore.swift; sourceTree = "<group>"; };
+		A1000000000000000000020C /* FallbackStyles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FallbackStyles.swift; sourceTree = "<group>"; };
+		A1000000000000000000020D /* ClockFaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockFaceView.swift; sourceTree = "<group>"; };
+		A1000000000000000000020E /* AnalogClockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalogClockView.swift; sourceTree = "<group>"; };
+		A1000000000000000000020F /* DigitalClockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DigitalClockView.swift; sourceTree = "<group>"; };
+		A10000000000000000000210 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000211 /* ClockItWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockItWidget.swift; sourceTree = "<group>"; };
+		A10000000000000000000212 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000213 /* ClockItWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ClockItWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000214 /* ClockIt.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClockIt.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000215 /* ClockIt.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ClockIt.entitlements; sourceTree = "<group>"; };
+		A10000000000000000000216 /* ClockItWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ClockItWidget.entitlements; sourceTree = "<group>"; };
+		A10000000000000000000217 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000501 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000502 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000601 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000602 /* ClockIt */,
+				A10000000000000000000603 /* ClockItWidget */,
+				A10000000000000000000604 /* Shared */,
+				A10000000000000000000605 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000602 /* ClockIt */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000201 /* ClockItApp.swift */,
+				A10000000000000000000606 /* Studio */,
+				A10000000000000000000607 /* Wallpaper */,
+				A10000000000000000000608 /* AI */,
+				A10000000000000000000210 /* Assets.xcassets */,
+				A10000000000000000000215 /* ClockIt.entitlements */,
+			);
+			path = ClockIt;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000603 /* ClockItWidget */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000211 /* ClockItWidget.swift */,
+				A10000000000000000000212 /* Assets.xcassets */,
+				A10000000000000000000216 /* ClockItWidget.entitlements */,
+				A10000000000000000000217 /* Info.plist */,
+			);
+			path = ClockItWidget;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000604 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000209 /* ColorHex.swift */,
+				A1000000000000000000020A /* ClockStyle.swift */,
+				A1000000000000000000020B /* ClockStore.swift */,
+				A1000000000000000000020C /* FallbackStyles.swift */,
+				A10000000000000000000609 /* Render */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000605 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000214 /* ClockIt.app */,
+				A10000000000000000000213 /* ClockItWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000606 /* Studio */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000202 /* StudioView.swift */,
+				A10000000000000000000203 /* StudioModel.swift */,
+				A10000000000000000000204 /* SettingsView.swift */,
+			);
+			path = Studio;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000607 /* Wallpaper */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000205 /* WallpaperCapture.swift */,
+			);
+			path = Wallpaper;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000608 /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000206 /* GrokClient.swift */,
+				A10000000000000000000207 /* StyleDirector.swift */,
+				A10000000000000000000208 /* APIKeyStore.swift */,
+			);
+			path = AI;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000609 /* Render */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000020D /* ClockFaceView.swift */,
+				A1000000000000000000020E /* AnalogClockView.swift */,
+				A1000000000000000000020F /* DigitalClockView.swift */,
+			);
+			path = Render;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000002 /* ClockIt */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000701 /* Build configuration list for PBXNativeTarget "ClockIt" */;
+			buildPhases = (
+				A10000000000000000000801 /* Sources */,
+				A10000000000000000000501 /* Frameworks */,
+				A10000000000000000000901 /* Resources */,
+				A10000000000000000000401 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A10000000000000000000A01 /* PBXTargetDependency */,
+			);
+			name = ClockIt;
+			productName = ClockIt;
+			productReference = A10000000000000000000214 /* ClockIt.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A10000000000000000000003 /* ClockItWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000702 /* Build configuration list for PBXNativeTarget "ClockItWidget" */;
+			buildPhases = (
+				A10000000000000000000802 /* Sources */,
+				A10000000000000000000502 /* Frameworks */,
+				A10000000000000000000902 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClockItWidget;
+			productName = ClockItWidget;
+			productReference = A10000000000000000000213 /* ClockItWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+			};
+			buildConfigurationList = A10000000000000000000703 /* Build configuration list for PBXProject "ClockIt" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A10000000000000000000601;
+			productRefGroup = A10000000000000000000605 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000002 /* ClockIt */,
+				A10000000000000000000003 /* ClockItWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000000000000000000901 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000110 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000902 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000119 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000000000000000000801 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000101 /* ClockItApp.swift in Sources */,
+				A10000000000000000000102 /* StudioView.swift in Sources */,
+				A10000000000000000000103 /* StudioModel.swift in Sources */,
+				A10000000000000000000104 /* SettingsView.swift in Sources */,
+				A10000000000000000000105 /* WallpaperCapture.swift in Sources */,
+				A10000000000000000000106 /* GrokClient.swift in Sources */,
+				A10000000000000000000107 /* StyleDirector.swift in Sources */,
+				A10000000000000000000108 /* APIKeyStore.swift in Sources */,
+				A10000000000000000000109 /* ColorHex.swift in Sources */,
+				A1000000000000000000010A /* ClockStyle.swift in Sources */,
+				A1000000000000000000010B /* ClockStore.swift in Sources */,
+				A1000000000000000000010C /* FallbackStyles.swift in Sources */,
+				A1000000000000000000010D /* ClockFaceView.swift in Sources */,
+				A1000000000000000000010E /* AnalogClockView.swift in Sources */,
+				A1000000000000000000010F /* DigitalClockView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000802 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000111 /* ClockItWidget.swift in Sources */,
+				A10000000000000000000112 /* ColorHex.swift in Sources */,
+				A10000000000000000000113 /* ClockStyle.swift in Sources */,
+				A10000000000000000000114 /* ClockStore.swift in Sources */,
+				A10000000000000000000115 /* FallbackStyles.swift in Sources */,
+				A10000000000000000000116 /* ClockFaceView.swift in Sources */,
+				A10000000000000000000117 /* AnalogClockView.swift in Sources */,
+				A10000000000000000000118 /* DigitalClockView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A10000000000000000000A01 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A10000000000000000000003 /* ClockItWidget */;
+			targetProxy = A10000000000000000000301 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A10000000000000000000B01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A10000000000000000000B02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A10000000000000000000B03 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ClockIt/ClockIt.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3C6GBXZBF3;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Clock It";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vinitk.clockit;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A10000000000000000000B04 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ClockIt/ClockIt.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3C6GBXZBF3;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Clock It";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vinitk.clockit;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A10000000000000000000B05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ClockItWidget/ClockItWidget.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3C6GBXZBF3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClockItWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Clock It";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vinitk.clockit.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A10000000000000000000B06 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ClockItWidget/ClockItWidget.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3C6GBXZBF3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClockItWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Clock It";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vinitk.clockit.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000701 /* Build configuration list for PBXNativeTarget "ClockIt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000B03 /* Debug */,
+				A10000000000000000000B04 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000702 /* Build configuration list for PBXNativeTarget "ClockItWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000B05 /* Debug */,
+				A10000000000000000000B06 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000703 /* Build configuration list for PBXProject "ClockIt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000B01 /* Debug */,
+				A10000000000000000000B02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A10000000000000000000001 /* Project object */;
+}
